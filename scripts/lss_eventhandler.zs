@@ -962,7 +962,9 @@ class LSS_EventHandler : EventHandler
             for (int j = 0; j < currentWeapons.Size(); j++)
             {
                 // Null checks
-                if (currentWeapons[j] == null) continue;
+                if (currentWeapons[j] == null ||
+                currentWeapons[j].Weapon == null ||
+                droppedWeaponList[i] == null) continue;
 
                 if (currentWeapons[j].Weapon.GetClassName() == droppedWeaponList[i].GetClassName())
                 {
